@@ -54,7 +54,7 @@ test('French is the first-visit language and both controls are connected', () =>
   assert.match(html, /return saved==='en'\|\|saved==='fr'\?saved:'fr'/);
   assert.match(html, /#language-fr['"]?\)\.addEventListener\('click',[\s\S]*?switchLanguage\('fr'\)/);
   assert.match(html, /#language-en['"]?\)\.addEventListener\('click',[\s\S]*?switchLanguage\('en'\)/);
-  assert.match(html, /function switchLanguage\(language\)/);
+  assert.match(html, /function switchLanguage\(lang\)/);
 });
 
 test('founder-page narratives have French translations', () => {
